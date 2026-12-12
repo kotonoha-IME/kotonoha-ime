@@ -1,0 +1,18 @@
+pluginManagement {
+    repositories {
+        if (providers.gradleProperty('pinnedMavenRepository').isPresent()) { maven { url=uri(providers.gradleProperty('pinnedMavenRepository').get()) } }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        if (providers.gradleProperty('pinnedMavenRepository').isPresent()) { maven { url=uri(providers.gradleProperty('pinnedMavenRepository').get()) } }
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = 'KotonohaIme'
+include ':app'

@@ -1,0 +1,301 @@
+{
+  "format": 1,
+  "abi": "arm64-v8a",
+  "bundle": {
+    "name": "Kotonoha-rc4-fixed-build-assets.zip",
+    "sha256": "e18c8678241a3fc0d7161b267d974c3a598043caf319f577fc94de32eb9b257a",
+    "bytes": 42191492
+  },
+  "bundle_members": {
+    "COMPONENT_LICENSE_MAP.tsv": {
+      "bytes": 11692,
+      "sha256": "1d53978ad18c244dc3a1f460607717036e33e12e2e7685b7f3b321a6a99ef655"
+    },
+    "DATA_ATTRIBUTION.txt": {
+      "bytes": 6687,
+      "sha256": "58fe2b5ab8260aa4458c4169e3c19c9a1dca9b48664e2324fdfa2ab2f3353a92"
+    },
+    "KNOWN_LIMITATIONS.md": {
+      "bytes": 3138,
+      "sha256": "7aebdcd16a0101cd8079c0a1baff97bcb20cfdedbeb5a21454a2ba767133697b"
+    },
+    "LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSE_SCOPE.md": {
+      "bytes": 1708,
+      "sha256": "17b44f3c420ddfdee49356c170894156b508aa82f1b342def0c25dd144f6a138"
+    },
+    "MODEL_CARD.md": {
+      "bytes": 11907,
+      "sha256": "4fddc5a2d5f9712b7b5c3b8da3db9f5c4bb23e820db6e4e35758ba632bea63ca"
+    },
+    "PRIVACY_POLICY.md": {
+      "bytes": 14897,
+      "sha256": "910de0ddcddc0ae1567701348d88524c8f3685abae9956407f43996b15909745"
+    },
+    "README.md": {
+      "bytes": 1058,
+      "sha256": "bdc51a49b13f9088106035cf3e639b2adb976012cc5520a148a91af3a51b85f6"
+    },
+    "SOURCE-FORM.txt": {
+      "bytes": 3229,
+      "sha256": "07d23755d334c2f2bc00dfc480f99645dea323653a2eccc8fd5498f535cae2c0"
+    },
+    "THIRD_PARTY_NOTICES": {
+      "bytes": 5802,
+      "sha256": "b4165a1b8add4a0fdb246da1576253a67f47d80d928d4adbe236cf86fb30074b"
+    },
+    "assets/composition-lookup.bin": {
+      "bytes": 1169591,
+      "sha256": "418aeb258a11623f385af07014954054dbbf6010cbd49bd048936d51c9ecc8ab"
+    },
+    "assets/model-files.json": {
+      "bytes": 3101,
+      "sha256": "5fe41894b9b39357764dcbdfed739e68d84b321b20cddf469453a8b978f0a8c4"
+    },
+    "assets/models.zip": {
+      "bytes": 31419803,
+      "sha256": "8305e91cadcca9f64e51db2975d2f72e1c99f3c10a751774e9967122fc57ba43"
+    },
+    "licenses/MASSIVE-1.1-LICENSE.txt": {
+      "bytes": 18704,
+      "sha256": "c2e6ea015269147de02117ebdd91f30ef09831251f5345fa8365273b1db1d435"
+    },
+    "licenses/MASSIVE-1.1-NOTICE.md": {
+      "bytes": 502,
+      "sha256": "b90534ccd20c6f0e1e5239567af0d150496339542b75a15bfbc3e1e737593ddb"
+    },
+    "licenses/androidx-apache-2.txt": {
+      "bytes": 10175,
+      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+    },
+    "licenses/androidx-notice.txt": {
+      "bytes": 568,
+      "sha256": "9e7752b37d27817b1b2e9ef714450b39df8fa0621abb01202329cbc2497f9ca1"
+    },
+    "licenses/asset-scope.txt": {
+      "bytes": 312,
+      "sha256": "4b99658c38c419436deb709ccf8231e29ee5a9d33a9962c9355be24fb6b57f9f"
+    },
+    "licenses/cc-by-4.txt": {
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    "licenses/component-scope.txt": {
+      "bytes": 5197,
+      "sha256": "a3c518e13be7cc2433f30f7cf0917344b00463e11eb349804fe5bde0d21b246d"
+    },
+    "licenses/d8/DICTIONARY-NOTICES.txt": {
+      "bytes": 5750,
+      "sha256": "6b1de66bc6fa30e0b45dc45b8c8f6c57bd78aff923c261a3efffac8eb86f7bac"
+    },
+    "licenses/d8/MOZC-LICENSE": {
+      "bytes": 5734,
+      "sha256": "44cdd923b91ea9199293abecc2762c70c87dbf1e581c027a94c416368d1a648c"
+    },
+    "licenses/d8/ONNXRUNTIME-LICENSE.txt": {
+      "bytes": 1094,
+      "sha256": "c250d6278f0b47a6439fb7592b08b58a55eb9f535aa49a1db63211c3f982b674"
+    },
+    "licenses/d8/ONNXRUNTIME-THIRDPARTY.txt": {
+      "bytes": 333022,
+      "sha256": "e00f828e0a33de591a355ae6606d2625f5758da7d2c844db7821c9dd3e3647b6"
+    },
+    "licenses/native-supplement.txt": {
+      "bytes": 3173,
+      "sha256": "18be6b7be647ba69e0c973253b3198c2c52da5e97bbd6af3c2a39225c3931b77"
+    },
+    "licenses/prediction-provenance.txt": {
+      "bytes": 1679,
+      "sha256": "255918a4c4d8c85795c350c4084d87e6eb10ac156c58a1363e378bf2b55c67f3"
+    },
+    "licenses/project-apache-2.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "licenses/runtime-313/CPython-Android-build-env.sh": {
+      "bytes": 3454,
+      "sha256": "48efdd82c034e71ab57358043551346b84b33d01eea2101644ab90cdc2c27af6"
+    },
+    "licenses/runtime-313/CPython-Android-build.py": {
+      "bytes": 36900,
+      "sha256": "b2f846ce4ead73569085483aa1eeb9505ab1605409aebd70c9a2853c357592ce"
+    },
+    "licenses/runtime-313/CPython-Expat-COPYING.txt": {
+      "bytes": 1144,
+      "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87"
+    },
+    "licenses/runtime-313/CPython-LICENSE.txt": {
+      "bytes": 13809,
+      "sha256": "78b12c3a81360b357002334f0e70ea0e92eebf7a9b358805c03c48484945f3bb"
+    },
+    "licenses/runtime-313/CPython-additional-notices.txt": {
+      "bytes": 9772,
+      "sha256": "56a3d7100319e28386a006c3fd0d3813604cce21d37203cd9ce29347a51d3e24"
+    },
+    "licenses/runtime-313/CPython-libmpdec-notice.h": {
+      "bytes": 41684,
+      "sha256": "ea0b9c6b296c13aed6ecaa50b463e39a9c1bdc059b84f50507fd8247b2e660f9"
+    },
+    "licenses/runtime-313/Chaquopy-LICENSE.txt": {
+      "bytes": 1076,
+      "sha256": "345a9fdfeed355d37b18569ef277ba56eb0ab7c0b17a08a90163ce8d33d2b862"
+    },
+    "licenses/runtime-313/MPL-2.0.txt": {
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    "licenses/runtime-313/NumPy-ma-LICENSE.txt": {
+      "bytes": 1593,
+      "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6"
+    },
+    "licenses/runtime-313/NumPy-random-additional-notices.txt": {
+      "bytes": 14089,
+      "sha256": "edf54e9f396265bcbff91a1c70124d8b4bd7777d93dd51b2a517357fb8ce84db"
+    },
+    "licenses/runtime-313/OpenBLAS-LICENSE.txt": {
+      "bytes": 1548,
+      "sha256": "190b5a9c8d9723fe958ad33916bd7346d96fab3c5ea90832bb02d854f620fcff"
+    },
+    "licenses/runtime-313/OpenBLAS-Netlib-LICENSE.txt": {
+      "bytes": 2266,
+      "sha256": "978539245c405775bf347b1256c36df4daf8b69a64b099e94b1d53742201621e"
+    },
+    "licenses/runtime-313/OpenSSL-3.5.9-LICENSE.txt": {
+      "bytes": 10175,
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+    },
+    "licenses/runtime-313/PocketFFT-sincospi-attribution.txt": {
+      "bytes": 2281,
+      "sha256": "69043df5f4d29608b39b5e0fccd5a7c6b5c72de1eba6ac655a03d9eda9bb39ab"
+    },
+    "licenses/runtime-313/SOURCES.txt": {
+      "bytes": 3177,
+      "sha256": "2b68c7313d24a5cccd76311865f928c031f41f1b30bc2cc2e9f18f930fdcf6fc"
+    },
+    "licenses/runtime-313/bootstrap-vendored-notices.txt": {
+      "bytes": 48154,
+      "sha256": "5732de7f304675c359f8eb4775acf8c0c7b1bf72bd33e4eedc7f16a61bcaa652"
+    },
+    "licenses/runtime-313/certifi-2026.10.23-LICENSE.txt": {
+      "bytes": 989,
+      "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+    },
+    "licenses/runtime-313/chaquopy_libcxx-180000.dist-info_LICENSE.TXT": {
+      "bytes": 16703,
+      "sha256": "539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b"
+    },
+    "licenses/runtime-313/chaquopy_openblas-0.3.33.dist-info_LICENSE": {
+      "bytes": 1548,
+      "sha256": "190b5a9c8d9723fe958ad33916bd7346d96fab3c5ea90832bb02d854f620fcff"
+    },
+    "licenses/runtime-313/libffi-3.4.4-LICENSE.txt": {
+      "bytes": 1132,
+      "sha256": "2c9c2acb9743e6b007b91350475308aee44691d96aa20eacef8e199988c8c388"
+    },
+    "licenses/runtime-313/marisa_trie-1.3.1.dist-info_licenses_LICENSE": {
+      "bytes": 1086,
+      "sha256": "9b6a4cc86751eb359fecca21c8fd8a127046acbe369a2e8a9c19224cbcc0ef3c"
+    },
+    "licenses/runtime-313/marisa_trie-1.3.1.dist-info_licenses_NDK-NOTICE": {
+      "bytes": 493924,
+      "sha256": "a3c12eee897f63991da71464b690433a15d0d74a508ce0e275436279bdcaff58"
+    },
+    "licenses/runtime-313/marisa_trie-1.3.1.dist-info_licenses_marisa-trie_COPYING.md": {
+      "bytes": 2275,
+      "sha256": "edf58dab34c3dc239ba4ba2d5d3d844d8c5b442aa4dd1149fac81b2d8c6cb8d1"
+    },
+    "licenses/runtime-313/numpy-1.26.2.dist-info_LICENSE.txt": {
+      "bytes": 1543,
+      "sha256": "263223390c43a9d4a0841e0209265fd927a198f8e89c8eee809b7437d7e5e8c2"
+    },
+    "licenses/runtime-313/numpy-1.26.2.dist-info_LICENSES_bundled.txt": {
+      "bytes": 1082,
+      "sha256": "ad41b7898fb2e9112cc665a7a99ba46239cdd780183dbc87f2aae6f3872a6e30"
+    },
+    "licenses/runtime-313/numpy_LICENSE.txt": {
+      "bytes": 1543,
+      "sha256": "263223390c43a9d4a0841e0209265fd927a198f8e89c8eee809b7437d7e5e8c2"
+    },
+    "licenses/runtime-313/numpy_core_include_numpy_libdivide_LICENSE.txt": {
+      "bytes": 1018,
+      "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec"
+    },
+    "licenses/shared-notices.txt": {
+      "bytes": 19920,
+      "sha256": "a66108f1351f4ccfeae15499261b075d58ce56336b5f9ab8d02a9fbe72559326"
+    },
+    "licenses/sources.txt": {
+      "bytes": 312,
+      "sha256": "4b99658c38c419436deb709ccf8231e29ee5a9d33a9962c9355be24fb6b57f9f"
+    },
+    "licenses/sumire-mit.txt": {
+      "bytes": 1068,
+      "sha256": "92dee8c459ec7a90ff505414adba21b6bef2219f40b7d8d0d2183dea3f65df75"
+    },
+    "licenses/unidic-2.1.2-LICENSE.txt": {
+      "bytes": 1515,
+      "sha256": "d2cfdec25d7acb59b7aee2c9b36fd52470773cee58a2c340c179f435ab053bf2"
+    },
+    "licenses/unidic-lite-1.0.8-LICENSE.txt": {
+      "bytes": 1051,
+      "sha256": "34565936df8ff50715b729c065d0b2a475231da79efc4c2279e2bccee5f02a33"
+    },
+    "wheels/NumPy-ma-LICENSE.txt": {
+      "bytes": 1593,
+      "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6"
+    },
+    "wheels/chaquopy_libcxx-180000-0-py3-none-android_24_arm64_v8a.whl": {
+      "bytes": 413239,
+      "sha256": "811547210b01eefb0fb850fd35bd27b53a00a76b9466b8c03e049b7e8175004b"
+    },
+    "wheels/chaquopy_openblas-0.3.33-1-py3-none-android_24_arm64_v8a.whl": {
+      "bytes": 4583597,
+      "sha256": "97d5051f13dd0ee7d6eef23f5f2029e3057042c2c7a7af751b4fbb196698f381"
+    },
+    "wheels/marisa_trie-1.3.1-1-cp313-cp313-android_24_arm64_v8a.whl": {
+      "bytes": 349789,
+      "sha256": "571679c50e02886541a610b640da20e86f864e5b4139745c2b3ce20e2c933132"
+    },
+    "wheels/numpy-1.26.2-0-cp313-cp313-android_24_arm64_v8a.whl": {
+      "bytes": 5085708,
+      "sha256": "05db9adc14aa49f075a5ea5c59559c361e54efd926f321eddd3b37e2fd05b721"
+    }
+  },
+  "direct_downloads": [
+    {
+      "name": "onnxruntime-android-1.23.2.aar",
+      "url": "https://repo.maven.apache.org/maven2/com/microsoft/onnxruntime/onnxruntime-android/1.23.2/onnxruntime-android-1.23.2.aar",
+      "sha256": "82048d1f462218adae4ba76477089ab0ba76093d84f733540066db1a8ba6b827",
+      "bytes": 30241654
+    }
+  ],
+  "toolchain": {
+    "JDK": 17,
+    "Gradle": "8.11.1",
+    "AGP": "8.9.2",
+    "Chaquopy": "17.2.0",
+    "AndroidPlatform": 35,
+    "BuildTools": "35.0.0",
+    "buildPython": "3.13",
+    "targetPython": "3.13.16",
+    "NDK": "not needed for packaged fixed binaries"
+  },
+  "python_wheel_versions": {
+    "numpy": "1.26.2-0",
+    "marisa-trie": "1.3.1-1",
+    "chaquopy-openblas": "0.3.33-1",
+    "chaquopy-libcxx": "180000-0"
+  },
+  "adopted_model": {
+    "weights_sha256": "3de7cd38de208000ffa0f36052bca21d208400f65bc4e4f4f213ffa628c0f891",
+    "config_sha256": "e915cb2276487264b4d820ef622abf68cdcd96087cf323c88f386a9aba360eef",
+    "asset_manifest_sha256": "5fe41894b9b39357764dcbdfed739e68d84b321b20cddf469453a8b978f0a8c4",
+    "profile": "E1_opt-B",
+    "threads": 4,
+    "spinning": false,
+    "tokenizer_sha256": "5a2b860ce94638c74564550467d292bbade4eeb536d43510c2a8dcecbf694f9e"
+  }
+}

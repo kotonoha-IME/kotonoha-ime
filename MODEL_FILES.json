@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "model": "Kotonoha-KKC-24M-Q4",
+  "files": {
+    "weights.bin": {
+      "bytes": 15405056,
+      "sha256": "3de7cd38de208000ffa0f36052bca21d208400f65bc4e4f4f213ffa628c0f891"
+    },
+    "incremental.onnx": {
+      "bytes": 23883,
+      "sha256": "59cf05a230802c1cfb9a734ce1bdb03ca15e742b674f4135013eaa51dfe2cb34"
+    },
+    "model.json": {
+      "bytes": 1823,
+      "sha256": "e915cb2276487264b4d820ef622abf68cdcd96087cf323c88f386a9aba360eef"
+    },
+    "vocab.json": {
+      "bytes": 33361,
+      "sha256": "5a2b860ce94638c74564550467d292bbade4eeb536d43510c2a8dcecbf694f9e"
+    },
+    "vocab_codec.py": {
+      "bytes": 286,
+      "sha256": "d13895ede8ba32141ee1ab135ea5201d1f262b5d7292330445e8cf1288148d11"
+    }
+  },
+  "total_bytes": 15464409,
+  "inference": "Custom Direct-Q4 group32; E1_opt-B; CPU4 threads; spinning disabled",
+  "application": {
+    "file": "Kotonoha-1.0.0-rc4-E1-B-4T-arm64.apk",
+    "bytes": 86473796,
+    "sha256": "3dcd9fe19a0d31198bb802785b24d5118ece96c81c80979fba9668237e09d06b",
+    "versionName": "1.0.0-rc4",
+    "versionCode": 90004,
+    "signing_certificate_sha256": "8e047d75c321009c32c0f79d843847fecabfbeab16ca7ae8a2f459e17109b804"
+  }
+}

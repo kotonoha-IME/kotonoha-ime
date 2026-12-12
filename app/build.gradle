@@ -1,0 +1,67 @@
+plugins { id 'com.android.application' version '8.9.2'; id 'com.chaquo.python' version '17.2.0' }
+def buildOutput = providers.gradleProperty('buildOutputRoot')
+if (buildOutput.isPresent()) layout.buildDirectory = file(buildOutput.get())
+android {
+    namespace 'jp.imeworkshop.kotonoha'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    buildFeatures { buildConfig true }
+    defaultConfig {
+        applicationId 'jp.imeworkshop.kotonohapython313.direct'
+        minSdk 29
+        targetSdk 35
+        def updateVersion = providers.gradleProperty('appVersionCode').getOrElse('90004').toInteger()
+        if (updateVersion < 9 || updateVersion > 2100000000) {
+            throw new GradleException('appVersionCode must be between 9 and 2100000000.')
+        }
+        versionCode updateVersion
+        versionName '1.0.0-rc4'
+        ndk { abiFilters providers.gradleProperty('uiAbi').getOrElse('arm64-v8a') }
+        buildConfigField 'boolean','LOCAL_D8','false'
+        resValue 'string','app_name','ことのは入力'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    sourceSets.main.java.srcDir('src/portable/java')
+    sourceSets.main.assets.srcDir(providers.gradleProperty('fixedAssets').get())
+    androidResources { noCompress += ['zip', 'bin'] }
+    // A release without an explicitly supplied existing key stays unsigned.
+    def existingKey = providers.gradleProperty('existingSigningKey')
+    if (existingKey.isPresent()) {
+        signingConfigs.debug.storeFile file(existingKey.get())
+        buildTypes.release.signingConfig signingConfigs.debug
+    }
+    testOptions.unitTests.includeAndroidResources = true
+}
+tasks.withType(JavaCompile).configureEach { options.encoding='UTF-8' }
+tasks.withType(Test).configureEach {
+    systemProperty 'kotonoha.asset', file('src/main/assets/composition-lookup.bin').absolutePath
+    def previews = layout.buildDirectory.dir('reports/kotonoha-previews')
+    systemProperty 'kotonoha.previewDir', previews.get().asFile.absolutePath
+    doFirst { previews.get().asFile.mkdirs() }
+}
+def ort = providers.gradleProperty('ortAar').getOrElse('')
+if (!file(ort).isFile()) throw new GradleException('Supply -PortAar with the pinned ORT Android 1.23.2 AAR.')
+configurations.configureEach { resolutionStrategy.activateDependencyLocking() }
+dependencies {
+    implementation files(ort)
+    implementation 'androidx.autofill:autofill:1.3.0'
+    if (providers.gradleProperty('checkAndroidViews').isPresent()) {
+        testImplementation 'junit:junit:4.13.2'
+        testImplementation 'org.robolectric:robolectric:4.15.1'
+    }
+}
+
+
+chaquopy {
+    defaultConfig {
+        version '3.13'
+        buildPython providers.gradleProperty('portPython').get()
+        pip {
+            install 'numpy==1.26.2'
+            install 'marisa-trie==1.3.1'
+            install 'chaquopy-openblas==0.3.33'
+            install 'chaquopy-libcxx==180000'
+            options '--only-binary', ':all:', '--no-index', '--find-links', providers.gradleProperty('pinnedWheelDirectory').get()
+        }
+    }
+}

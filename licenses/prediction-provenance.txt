@@ -1,0 +1,14 @@
+Amazon MASSIVE 1.1 / FitzGerald et al., Japanese train, CC BY 4.0.
+Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+Dataset: https://huggingface.co/datasets/AmazonScience/massive
+License: https://creativecommons.org/licenses/by/4.0/ (bundled: licenses/MASSIVE-1.1-LICENSE.txt, licenses/cc-by-4.txt)
+Upstream NOTICE (including SLURP CC BY 4.0 attribution): licenses/MASSIVE-1.1-NOTICE.md / https://github.com/alexa/massive/blob/main/NOTICE.md
+SLURP license: https://github.com/pswietojanski/slurp/blob/master/LICENSE.txt (CC BY 4.0)
+
+形態素解析・読み付与ツール（ビルド時のみ使用、UniDic辞書バイナリはAPKに非同梱）：
+unidic-lite 1.0.8（ラッパー: MIT, Copyright 2020 Paul McCann, https://github.com/polm/unidic-lite, licenses/unidic-lite-1.0.8-LICENSE.txt）に同梱された UniDic 2.1.2（Copyright (c) 2011-2017, The UniDic Consortium; GPL v2.0 / LGPL v2.1 / Modified BSD のトリプルライセンスから Modified BSD [BSD-3-Clause] を選択, licenses/unidic-2.1.2-LICENSE.txt; 国立国語研究所/UniDic Consortium、伝康晴ほか 2007）を fugashi 経由で使用。
+
+変更内容：
+日本語訓練分を部分抽出し、unidic-lite 1.0.8（UniDic 2.1.2）で形態素解析・読み付与を実施。開発一致例と内部確認例を除外。接頭辞補完・次語・逆引き及び選択した頻度を再集計しました。
+
+2026-11-28: 入力中の接頭辞補完・文脈加点および逆引き向けに再梱包（assets/composition-lookup.bin）。確定後の次語予測は提供しません。入力中に参照するレコードの本文・読み・点数は変更していません。

@@ -1,0 +1,6 @@
+<!-- Original icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#155C4D" android:pathData="M0,0h48v48h-48z"/>
+    <path android:fillColor="#FFF3D7" android:pathData="M13,30c0,-11 11,-17 24,-17c0,13 -8,22 -18,22l-5,5l-3,-3l11,-12l-2,-2z"/>
+</vector>

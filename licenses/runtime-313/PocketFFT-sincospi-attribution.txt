@@ -1,0 +1,33 @@
+PocketFFT sin/cos approximation attribution
+
+The unchanged NumPy 1.26.2 numpy/fft/_pocketfft.c identifies an adaptation of the sinpi/cospi approximation linked below. The matching approximation coefficients and principal operations also appear in Norbert Juffa's 2015 BSD-2-Clause post. This precautionary attribution is limited to that shared kernel, not a claim that all later code or all NumPy is covered by that post's permission. Existing PocketFFT BSD-3-Clause notices remain in effect. The original license spelling is retained verbatim.
+
+Fixed NumPy source: https://raw.githubusercontent.com/numpy/numpy/v1.26.2/numpy/fft/_pocketfft.c
+Later source reference: https://stackoverflow.com/questions/42792939/implementation-of-sinpi-and-cospi-using-standard-c-math-library
+2015 source and permission: https://forums.developer.nvidia.com/t/a-more-accurate-and-potentially-faster-double-precision-sincospi-implementation/39071
+
+Copyright (c) 2015, Norbert Juffa
+  All rights reserved.
+
+  Redistribution and use in source and binary forms, with or without 
+  modification, are permitted provided that the following conditions
+  are met:
+
+  1. Redistributions of source code must retain the above copyright 
+     notice, this list of conditions and the following disclaimer.
+
+  2. Redistributions in binary form must reproduce the above copyright
+     notice, this list of conditions and the following disclaimer in the
+     documentation and/or other materials provided with the distribution.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS 
+  "AS IS" AND ANY SINCOSPIRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT 
+  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+  HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT 
+  LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT 
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

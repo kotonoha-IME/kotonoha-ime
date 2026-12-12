@@ -1,0 +1,80 @@
+Kotonoha-KKC-24M-Q4: data attribution (current model, updated 2026-12-12)
+
+MASSIVE 1.1 Japanese / Amazon MASSIVE / FitzGerald et al.
+Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+Dataset: https://huggingface.co/datasets/AmazonScience/massive
+Official S3 archive (verified SHA-256 4cba5faa...): https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.1.tar.gz
+License and disclaimer: https://creativecommons.org/licenses/by/4.0/
+Bundled verbatim upstream LICENSE & NOTICE (recovered from official MASSIVE 1.1 tarball):
+  licenses/MASSIVE-1.1-LICENSE.txt and licenses/MASSIVE-1.1-NOTICE.md
+Upstream NOTICE URL: https://github.com/alexa/massive/blob/main/NOTICE.md
+MASSIVE was produced by localizing and translating English SLURP text into 50 languages, and includes
+some English text data from SLURP.
+SLURP repository: https://github.com/pswietojanski/slurp
+SLURP license: https://github.com/pswietojanski/slurp/blob/master/LICENSE.txt (CC BY 4.0)
+SLURP paper: https://aclanthology.org/2020.emnlp-main.588.pdf
+The derived short-phrase lookup table (assets/composition-lookup.bin) IS distributed in the APK and
+fixed build assets under CC BY 4.0 (while raw MASSIVE corpus sentences are not distributed).
+Changes: Japanese train subset selection, build-time morphological analysis and reading assignment via
+fugashi using unidic-lite 1.0.8 (wrapper MIT, Copyright 2020 Paul McCann, https://github.com/polm/unidic-lite)
+bundling UniDic 2.1.2 (Copyright (c) 2011-2017, The UniDic Consortium; GPLv2/LGPLv2.1/Modified BSD triple
+license — Modified BSD [BSD-3-Clause] selected; NINJAL / Den et al., 2007; UniDic dictionary binaries are
+NOT bundled in the APK; verbatim licenses at licenses/unidic-2.1.2-LICENSE.txt and
+licenses/unidic-lite-1.0.8-LICENSE.txt), exclusion of matching development/internal-check records,
+prefix/next-word/reverse lookup and selected-frequency aggregation, binary encoding and 2026-11-28
+repackaging for composing-prefix/context/reverse lookup. The current IME has no post-commit next-word
+prediction. Previously recorded modifications are retained in licenses/prediction-provenance.txt in the
+source and notices archive and in the APK.
+No Amazon, SLURP, or UniDic Consortium endorsement is implied. The original licenses and disclaimers apply.
+
+Database attribution, separate from the licenses on project code and numeric model weights:
+This model's recorded training/preparation uses information from LLM-jp Corpus v4 CC level0
+and FineWeb2, made available under the Open Data Commons Attribution License (ODC-By) v1.0.
+LLM-jp Corpus v4, fixed revision 9057147090263ca4dc52b64daa7e931629064b1c:
+https://gitlab.llm-jp.nii.ac.jp/datasets/llm-jp-corpus-v4/-/tree/9057147090263ca4dc52b64daa7e931629064b1c
+FineWeb2 / Hugging Face:
+https://huggingface.co/datasets/HuggingFaceFW/fineweb-2
+Database license: https://opendatacommons.org/licenses/by/1-0/
+Upstream web-crawl terms referenced by LLM-jp Corpus v4 / FineWeb2:
+Common Crawl Terms of Use: https://commoncrawl.org/terms-of-use
+This attribution accompanies the released outputs. No CC level0/FineWeb2 n-gram database,
+prior database, or training-example table is distributed.
+ODC-By covers database rights within its terms, not every original web work independently.
+
+Wikipedia sources (distinct acquisition paths):
+- LLM-jp Corpus v4 ja_wiki track (20230720 dump, NII GitLab fixed rev 9057147090263ca4dc52b64daa7e931629064b1c):
+  CC BY-SA 3.0 track notation.
+- Conversion shard from the fixed Hugging Face dataset (no live API):
+  https://huggingface.co/datasets/wikimedia/wikipedia/blob/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/README.md
+  LLM-jp Corpus v4 lists CC BY-SA 3.0 for ja_wiki (20 July 2023 dump). For conversion adaptation we also used a separate source, wikimedia/wikipedia, 20231101.ja/train-00012-of-00015.parquet. Its dataset card lists CC BY-SA 3.0 and GFDL. The Wikimedia Terms of Use effective 7 June 2023 generally apply CC BY-SA 4.0 and GFDL to new text contributions. Some imported text may be unavailable under GFDL. Check the relevant page history and notices before reuse.
+  https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use
+
+Training-only dialogue sources:
+- RecomMind, fixed revision 62c05b2f1b1ddf66f9ae0ea735109c4299ff20f2, CC BY-SA 4.0:
+  https://github.com/ku-nlp/RecomMind/tree/62c05b2f1b1ddf66f9ae0ea735109c4299ff20f2
+  Takashi Kodama, Hirokazu Kiyomaru, Yin Jou Huang and Sadao Kurohashi, RecomMind (2024).
+  https://creativecommons.org/licenses/by-sa/4.0/
+- ASDC (megagonlabs/asdc), acquired from GitHub fixed commit f37d6575c73602adcb8ae3687520726793baa672:
+  https://github.com/megagonlabs/asdc/tree/f37d6575c73602adcb8ae3687520726793baa672
+  Corpus/annotations/documents: CC BY 4.0; upstream programs: Apache-2.0.
+  Used for kana-kanji conversion adaptation and training-time calibration.
+- RealPersonaChat: CC BY-SA 4.0; do not identify individuals or impersonate specific speakers.
+  https://github.com/nu-dialogue/real-persona-chat/tree/28d0b6b3865b29cabc26c230a2db37cdf315e937
+- JMultiWOZ: CC BY-SA 4.0; upstream README explicitly states trained models are not copies/derivatives
+  (do not generalize this statement to other CC BY-SA corpora).
+  https://github.com/nu-dialogue/jmultiwoz/tree/a78dd334b907e12318b76bb23d0a9ed1498b8d15
+- JMRD: CC BY-SA 4.0 (see the training sources section of MODEL_CARD.md).
+- Multi-relational Multi-party Chat Corpus (MRMP, CC BY-SA 4.0). The providers ask users to refrain from attempting to identify individuals or impersonating a particular speaker. When inferring traits or attributes, respect the rights of speakers who do not want such inferences made.
+  Provider guidance: https://github.com/nu-dialogue/multi-relational-multi-party-chat-corpus/blob/e6e39cb896df88781c7a2e0451226a527c5f1e2e/README.md#L264-L268
+  License: https://github.com/nu-dialogue/multi-relational-multi-party-chat-corpus/blob/e6e39cb896df88781c7a2e0451226a527c5f1e2e/LICENSE
+
+
+Source identities, roles, fixed revisions and terms are listed in the training sources section of MODEL_CARD.md. These corpus conditions are
+distinct from the project's own Apache-2.0 code/model license.
+
+
+Selected duplicate-filter reference (separate from direct training, selection and probe examples):
+Newschat with impression, Fuka Narita, repository MIT.
+https://github.com/fukanarita/newschat-with-impression/tree/fd09d8a7cad99449c5353447b785985fe8ac9a32
+Underlying news articles, tweets and other original works have separate rights; repository MIT does not license them. Existing fixed guard references are retained; no source examples are distributed.

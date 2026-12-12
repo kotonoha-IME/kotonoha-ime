@@ -1,0 +1,4 @@
+ことのは入力 / Kotonoha-KKC-24M-Q4
+CPU4スレッド、spinning無効のオンデバイスかな漢字変換。
+自作コードとモデル重みはApache-2.0、第三者資材は個別ライセンス。
+同梱原文、DATA_ATTRIBUTION.txt、LICENSE_SCOPE.md、SOURCE-FORM.txtを参照してください。
